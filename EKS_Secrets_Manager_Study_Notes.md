@@ -1,8 +1,17 @@
 # Kubernetes Pods with AWS Secrets Manager
 **ManishCareerTalks | DevOps Study Notes**
 
+**Instagram Link**
+https://www.instagram.com/manishcareertalks/?hl=en
+
+**Youtube Link**
+https://www.youtube.com/@ManishCareerTalks
+
 ## 1. Scenario and architecture
 A Java application running on Amazon EKS needs RDS database credentials. We will implement secure file-based secret retrieval using IRSA and the Secrets Store CSI Driver with AWS Secrets and Configuration Provider (ASCP).
+
+<img width="665" height="668" alt="image" src="https://github.com/user-attachments/assets/f926ab46-5edb-463d-b572-f3ef6c6ad97e" />
+
 
 **Flow:** Pod → CSI Driver / AWS provider → STS (assume IAM role using ServiceAccount token) → Secrets Manager → read-only mounted file → application.
 
