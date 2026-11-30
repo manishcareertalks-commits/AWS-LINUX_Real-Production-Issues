@@ -8,6 +8,13 @@
 <img width="589" height="620" alt="image" src="https://github.com/user-attachments/assets/415fc120-bccf-4897-ab22-e565f2aca175" />
 
 
+Instagram link 
+https://www.instagram.com/manishcareertalks/?hl=en
+
+Youtube link 
+https://www.youtube.com/@ManishCareerTalks
+
+
 ## 1. Production scenario
 
 Imagine Development, Testing, and Production teams sharing an Amazon EKS cluster, each with its own Kubernetes namespace. We need to stop individual workloads from specifying unreasonable CPU/memory resources **and** stop any one namespace from consuming the team's entire resource budget.
