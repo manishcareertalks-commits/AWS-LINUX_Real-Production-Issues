@@ -1,5 +1,12 @@
 # Kubernetes Services --- Interview Notes
 
+**Instagram link**
+https://www.instagram.com/manishcareertalks/?hl=en
+
+**Youtube link**
+https://www.youtube.com/@ManishCareerTalks
+
+
 <img width="729" height="889" alt="image" src="https://github.com/user-attachments/assets/a673fcf0-402f-44d4-b9b6-76ab8c89b718" />
 
 
