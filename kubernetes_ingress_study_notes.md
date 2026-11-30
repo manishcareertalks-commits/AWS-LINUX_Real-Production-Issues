@@ -1,5 +1,11 @@
 # Kubernetes Ingress and Ingress Controller — Study Notes
 
+Instagram link 
+https://www.instagram.com/manishcareertalks/?hl=en
+
+Youtube link 
+https://www.youtube.com/@ManishCareerTalks
+
 
 <img width="987" height="897" alt="image" src="https://github.com/user-attachments/assets/2e480f1b-5464-4727-9984-9d2420ff2b05" />
 
