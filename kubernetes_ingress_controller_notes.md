@@ -1,5 +1,12 @@
 # Kubernetes Ingress Controller — Production Study Notes
 
+Instagram link 
+https://www.instagram.com/manishcareertalks/?hl=en
+
+Youtube link 
+https://www.youtube.com/@ManishCareerTalks
+
+
 ## 1. Production Scenario
 
 An application runs on **Amazon EKS** with three microservices:
