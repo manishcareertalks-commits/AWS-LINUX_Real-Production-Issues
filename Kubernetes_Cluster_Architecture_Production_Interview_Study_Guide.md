@@ -1,4 +1,11 @@
 # Kubernetes Cluster Architecture — Production & Interview Study Guide
+Instagram link 
+https://www.instagram.com/manishcareertalks/?hl=en
+
+Youtube link 
+https://www.youtube.com/@ManishCareerTalks
+
+
 
 <img width="1157" height="882" alt="image" src="https://github.com/user-attachments/assets/44adc7c2-5a48-4e17-816d-a3802cbf2af6" />
 
