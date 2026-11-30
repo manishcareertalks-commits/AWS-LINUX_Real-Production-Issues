@@ -1,5 +1,11 @@
 # Kubernetes Horizontal Pod Autoscaler (HPA) — Production Study Notes
 
+Instagram link 
+https://www.instagram.com/manishcareertalks/?hl=en
+
+Youtube link 
+https://www.youtube.com/@ManishCareerTalks
+
 ## Interview scenario
 **Question:** An application is running in a Kubernetes cluster with 3 Pods. Traffic suddenly spikes and the Pods struggle to handle the load. How would you automatically scale the Pods in production?
 
