@@ -15,6 +15,9 @@ Three applications run in the same Kubernetes namespace: Frontend, Backend and P
 
 ## 3. Architecture
 
+<img width="664" height="374" alt="image" src="https://github.com/user-attachments/assets/d9f2c6e4-b635-4e14-946b-dcdcac3d1d3c" />
+
+
 ```text
 Frontend Pod (app: frontend)
        | Allowed
