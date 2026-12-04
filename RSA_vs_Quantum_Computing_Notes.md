@@ -10,6 +10,7 @@ https://www.youtube.com/@ManishCareerTalks
 ## 1. Why is RSA in the news?
 Recent reports about AI potentially cracking RSA-2048 remain unconfirmed. Separately, research into post-quantum cryptography has raised theoretical questions, but does not establish a practical attack on deployed ML-KEM or ML-DSA. The long-term quantum threat to RSA is well established. [1, 2]
 
+<img width="667" height="667" alt="image" src="https://github.com/user-attachments/assets/435efd79-2386-4dba-9134-f532bd758060" />
 
 
 ## 2. What is RSA and how does it work?
@@ -70,6 +71,9 @@ Decrypt previously captured data
 Long-lived financial, government and business secrets are particularly exposed. [3]
 
 ## 4. Solution: Post-Quantum Cryptography (PQC)
+
+<img width="670" height="226" alt="image" src="https://github.com/user-attachments/assets/d88d2a25-d4d8-4cf7-9e4a-99e17c2d6e03" />
+
 PQC uses mathematical problems designed to resist known classical and quantum attacks. It runs on ordinary computers. NIST finalized these standards on 13 August 2024. [4]
 
 | Algorithm | Standard | Purpose |
