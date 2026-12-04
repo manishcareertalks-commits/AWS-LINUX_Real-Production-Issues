@@ -1,8 +1,16 @@
 # RSA vs Quantum Computing
 *Quick revision notes | ManishCareerTalks | 4 December 2026*
 
+Instagram link -
+https://www.instagram.com/manishcareertalks/?hl=en
+
+Youtube Link -
+https://www.youtube.com/@ManishCareerTalks
+
 ## 1. Why is RSA in the news?
 Recent reports about AI potentially cracking RSA-2048 remain unconfirmed. Separately, research into post-quantum cryptography has raised theoretical questions, but does not establish a practical attack on deployed ML-KEM or ML-DSA. The long-term quantum threat to RSA is well established. [1, 2]
+
+
 
 ## 2. What is RSA and how does it work?
 RSA (Rivest–Shamir–Adleman) is a public-key cryptographic algorithm used for encryption, authentication and digital signatures. Its security relies on the difficulty of factoring a large integer.
