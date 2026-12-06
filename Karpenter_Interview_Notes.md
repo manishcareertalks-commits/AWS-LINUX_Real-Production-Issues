@@ -5,7 +5,7 @@ Instagram link https://www.instagram.com/manishcareertalks/?hl=en
 Youtube link https://www.youtube.com/@ManishCareerTalks
 
 
-<img width="667" height="467" alt="image" src="https://github.com/user-attachments/assets/9e4a7f0a-325a-4561-8e18-bc3b0e7ba16c" />
+<img width="661" height="465" alt="image" src="https://github.com/user-attachments/assets/d53a894f-ccd3-4ef5-8e23-b2a12c5ac079" />
 
 
 ## 1. Real-time scenario and working
