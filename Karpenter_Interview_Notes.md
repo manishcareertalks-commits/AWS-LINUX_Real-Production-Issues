@@ -1,10 +1,16 @@
 # Karpenter in Kubernetes --- Interview Notes
 
-*ManishCareerTalks \| AWS EKS \| DevOps & SRE*
+Instagram link https://www.instagram.com/manishcareertalks/?hl=en
+
+Youtube link https://www.youtube.com/@ManishCareerTalks
+
+
+<img width="667" height="467" alt="image" src="https://github.com/user-attachments/assets/9e4a7f0a-325a-4561-8e18-bc3b0e7ba16c" />
+
 
 ## 1. Real-time scenario and working
 
-An application has 10 running Pods. During a traffic spike, HPA increases replicas to 30. Assume the existing nodes have no spare capacity: 20 Pods remain Pending because they cannot be scheduled.
+An application has 3 running Pods. During a traffic spike, HPA increases replicas to 30. Assume the existing nodes have no spare capacity: 20 Pods remain Pending because they cannot be scheduled.
 
 Karpenter is an open-source node autoscaler. It detects unschedulable Pods, evaluates resource requests and scheduling constraints, selects suitable EC2 capacity, and creates NodeClaims. New nodes join EKS; the Kubernetes scheduler places Pods on them. When demand falls, Karpenter can consolidate nodes subject to disruption constraints.
 
