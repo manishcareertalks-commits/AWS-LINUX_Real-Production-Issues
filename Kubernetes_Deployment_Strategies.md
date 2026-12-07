@@ -1,6 +1,10 @@
 # Kubernetes Deployment Strategies
 **DevOps interview & production revision notes | ManishCareerTalks**
 
+Instagram link https://www.instagram.com/manishcareertalks/?hl=en
+
+Youtube link https://www.youtube.com/@ManishCareerTalks
+
 ## 1. Production scenario
 An e-commerce application runs on Amazon EKS with four replicas of V1. The team releases V2. The objective is to deploy safely, minimize downtime and enable rollback.
 
@@ -8,6 +12,9 @@ An e-commerce application runs on Amazon EKS with four replicas of V1. The team 
 
 ## 2. Recreate deployment
 Terminates all old Pods before creating new Pods during a Deployment update.
+
+<img width="1386" height="463" alt="image" src="https://github.com/user-attachments/assets/b057f37c-b899-456a-9b01-48b89242828e" />
+
 
 ```text
 [V1 V1 V1 V1] → [No serving Pods] → [V2 V2 V2 V2]
@@ -27,6 +34,9 @@ spec:
 
 ## 3. Rolling Update
 Gradually replaces old Pods with new Pods. This is the default Kubernetes Deployment strategy.
+
+<img width="1299" height="664" alt="image" src="https://github.com/user-attachments/assets/913bec9f-2d0c-4019-acba-af70c8c4877c" />
+
 
 ```text
 [V1 V1 V1 V1] → [V1 V1 V1 V2] → [V1 V1 V2 V2]
@@ -53,6 +63,9 @@ spec:
 ## 4. Blue-Green deployment
 Run two separate Deployments, typically in the same EKS cluster. Blue (V1) serves production while Green (V2) is validated through a preview endpoint.
 
+<img width="1337" height="662" alt="image" src="https://github.com/user-attachments/assets/7ff6509a-ad23-4650-9129-b8d3b00216f3" />
+
+
 ```text
 Before: ALB → Blue V1 (100%) | Green V2 (0%)
 After:  ALB → Blue V1 (0%)   | Green V2 (100%)
@@ -65,6 +78,9 @@ After:  ALB → Blue V1 (0%)   | Green V2 (100%)
 
 ## 5. Canary deployment
 Expose a small percentage of production traffic to V2 and increase it only after validation.
+
+<img width="1310" height="668" alt="image" src="https://github.com/user-attachments/assets/4c52c953-8edd-4634-a3e6-363040285596" />
+
 
 | Stage | V1 traffic | V2 traffic |
 |---|---:|---:|
@@ -82,6 +98,9 @@ Expose a small percentage of production traffic to V2 and increase it only after
 
 ## 6. A/B testing
 An experimentation technique that compares two versions using distinct user cohorts.
+
+<img width="1302" height="671" alt="image" src="https://github.com/user-attachments/assets/6b82281b-999e-410f-94b0-9a79ed3d79c9" />
+
 
 ```text
 Group A → routing rule → V1 checkout page
