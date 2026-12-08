@@ -2,6 +2,10 @@
 ### Production scenarios, comparison and interview revision notes
 *ManishCareerTalks*
 
+Instagram link https://www.instagram.com/manishcareertalks/?hl=en
+
+Youtube link https://www.youtube.com/@ManishCareerTalks
+
 ## 1. Fundamentals
 
 - **Amazon ECS (Elastic Container Service):** AWS-native managed container orchestration. A task definition describes containers; a task is a running instance; an ECS service maintains the desired task count.
