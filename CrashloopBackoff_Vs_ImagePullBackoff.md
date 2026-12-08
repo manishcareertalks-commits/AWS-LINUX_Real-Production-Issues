@@ -1,6 +1,11 @@
 # Kubernetes Troubleshooting: ImagePullBackOff vs CrashLoopBackOff
 **ManishCareerTalks | Production troubleshooting & interview notes**
 
+Instagram link https://www.instagram.com/manishcareertalks/?hl=en
+
+Youtube link https://www.youtube.com/@ManishCareerTalks
+
+
 ## 1. Quick comparison
 
 | Parameter | ImagePullBackOff | CrashLoopBackOff |
@@ -17,6 +22,9 @@ Both are container waiting reasons, not formal Pod phases. Backoff means Kuberne
 
 ### Production scenario: AWS EKS + ECR
 A Java Deployment references `123456789012.dkr.ecr.ap-south-1.amazonaws.com/java-app:v1`, but the tag does not exist in ECR. The kubelet attempts to pull the image through the container runtime. The pull fails (`ErrImagePull`), and repeated attempts lead to `ImagePullBackOff`.
+
+<img width="1181" height="666" alt="image" src="https://github.com/user-attachments/assets/a1415ddd-ab72-44bb-a444-7d7be8967fd5" />
+
 
 ### Step-by-step investigation
 
@@ -80,6 +88,9 @@ Update the Helm values or GitOps source of truth as well; prefer the normal rele
 
 ### Production scenario: Java application cannot connect to PostgreSQL
 The image is available and the container starts, but the Java process exits when its connection to `db-service:5432` fails. Kubernetes restarts the container according to its restart policy. Repeated termination causes restart backoff.
+
+
+<img width="1199" height="674" alt="image" src="https://github.com/user-attachments/assets/86481c1b-274a-4ea8-b136-aba1879eea15" />
 
 ### Step-by-step investigation
 
