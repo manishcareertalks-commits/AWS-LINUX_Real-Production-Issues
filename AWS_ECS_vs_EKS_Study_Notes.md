@@ -20,20 +20,8 @@ An AWS-hosted e-commerce startup has five microservices: User, Product, Cart, Or
 
 ### Architecture
 
-```mermaid
-flowchart LR
-  G[GitHub] --> J[Jenkins / Docker build]
-  J -->|Push image| R[Amazon ECR]
-  J -->|Update task definition and service| E[ECS services on Fargate]
-  R -->|Image pull| E
-  U[Customers] --> A[Application Load Balancer]
-  A --> E
-  E --> D[Amazon RDS]
-  E --> S[Amazon S3]
-  E --> C[CloudWatch]
-  C --> T[ECS Service Auto Scaling]
-  T -->|Adjust task count| E
-```
+<img width="671" height="670" alt="image" src="https://github.com/user-attachments/assets/620708f5-3a11-4d10-a7a8-22c31d338cc3" />
+
 
 ### Deployment workflow
 1. Developers commit code to GitHub. Jenkins runs tests, builds and scans Docker images, and pushes approved images to ECR.
@@ -58,22 +46,7 @@ The same company now operates 100 microservices across multiple development team
 
 ### Architecture
 
-```mermaid
-flowchart LR
-  G[Application Git repository] --> J[Jenkins / Docker build]
-  J -->|Push image| R[Amazon ECR]
-  J -->|Update desired image tag| H[GitOps repo / Helm values]
-  H --> A[Argo CD]
-  A -->|Render and reconcile manifests| E[EKS workloads on EC2]
-  R -->|Image pull| E
-  U[Customers] --> L[Application Load Balancer]
-  L --> I[Istio ingress gateway]
-  I --> E
-  K[Karpenter] -->|Provision EC2 nodes| E
-  P[Horizontal Pod Autoscaler] -->|Adjust replicas| E
-  E --> D[Amazon RDS / S3]
-  E --> C[CloudWatch / observability]
-```
+<img width="1007" height="673" alt="image" src="https://github.com/user-attachments/assets/0655d2bf-c6f7-45e1-882d-4ff148d152ad" />
 
 ### Deployment workflow
 1. Jenkins tests, builds and scans Docker images, then pushes them to ECR.
