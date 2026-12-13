@@ -6,6 +6,9 @@
 
 KEDA (Kubernetes Event-Driven Autoscaling) scales Kubernetes workloads using external events such as Amazon SQS queue depth, Kafka consumer lag, RabbitMQ messages and Prometheus metrics.
 
+<img width="669" height="669" alt="image" src="https://github.com/user-attachments/assets/5bef7c15-1c20-451f-886c-98c664d1d564" />
+
+
 ### E-commerce flash sale on Amazon EKS
 
 An order API receives customer requests and publishes order messages to Amazon SQS. A separate order-processing Deployment consumes these messages asynchronously. During a flash sale, the backlog grows rapidly, even if worker CPU utilization remains low (for example, when workers wait for external APIs).
@@ -83,6 +86,9 @@ kubectl create namespace orders
 For production, pin a tested chart version. Helm installs the operator, metrics API server, CRDs and required RBAC. Assume the `order-processor` Deployment already exists in the `orders` namespace.
 
 ### AWS authentication (IRSA example)
+
+<img width="673" height="664" alt="image" src="https://github.com/user-attachments/assets/20f0820f-e263-492f-8543-a43da33d3817" />
+
 
 Configure the EKS OIDC provider and an IAM role trusted by the KEDA operator service account. Configure that service account with the role ARN using the Helm chart's supported settings. Grant the role `sqs:GetQueueAttributes` on the target queue. The consumer needs its own IAM permissions for receiving and deleting messages (and changing visibility if required).
 
