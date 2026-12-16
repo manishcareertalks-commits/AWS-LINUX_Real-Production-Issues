@@ -1,12 +1,19 @@
 # CI/CD Pipeline Optimization
 ### Study & interview revision notes | ManishCareerTalks
 
+Instagram link https://www.instagram.com/manishcareertalks/?hl=en
+
+Youtube link https://www.youtube.com/@ManishCareerTalks
+
+<img width="672" height="623" alt="image" src="https://github.com/user-attachments/assets/c683101d-234b-4971-b464-7b160e7bcf80" />
+
+
 ## 1. Production scenario
 A Jenkins pipeline takes 30 minutes to build, validate and deploy an application to AWS EKS. The goal is to reduce execution time without bypassing tests, quality gates or security scans.
 
 Start by measuring stage durations, agent queue time, CPU/memory utilization, cache hit rates and deployment readiness time. Identify the critical path before optimizing.
 
-## 2. Before vs. after optimization
+## 2. Before vs. after optimization  ( Below time duration  is just taken for an example )
 
 | Stage | Before | After |
 |---|---:|---:|
