@@ -3,6 +3,8 @@
 ## Production scenario
 Developers deploy applications to Amazon EKS. Enforce non-root execution, prohibit privileged containers, restrict image registries and require resource limits at the API level, even when CI/CD is bypassed.
 
+<img width="671" height="528" alt="image" src="https://github.com/user-attachments/assets/ad4b4457-f634-4294-87ee-9115516c9fc9" />
+
 ## Admission workflow
 Developer / CI → Kubernetes API server → Authentication → Authorization → Mutating admission → Validating admission → Persist accepted object in etcd. Rejected requests return an error. Workload controllers and the scheduler subsequently create and schedule accepted workloads.
 
