@@ -1,5 +1,9 @@
 # Kubernetes Admission Controllers
 
+# Instagram link https://www.instagram.com/manishcareertalks/?hl=en
+
+# Youtube link https://www.youtube.com/@ManishCareerTalks
+
 ## Production scenario
 Developers deploy applications to Amazon EKS. Enforce non-root execution, prohibit privileged containers, restrict image registries and require resource limits at the API level, even when CI/CD is bypassed.
 
