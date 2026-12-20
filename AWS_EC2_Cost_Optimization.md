@@ -1,8 +1,10 @@
 # AWS EC2 Cost Optimization
 
-Instagram link https://www.instagram.com/manishcareertalks/?hl=en
+# Linkedin Profile   https://www.linkedin.com/in/manishpatil1994/
 
-Youtube link https://www.youtube.com/@ManishCareerTalks
+# Instagram link https://www.instagram.com/manishcareertalks/?hl=en
+
+# Youtube link https://www.youtube.com/@ManishCareerTalks
 
 ## 1. Production scenario
 An EC2-based application costs $300/month, including compute and associated infrastructure. Reduce total cost without compromising performance, security, availability or compliance. All dollar amounts below are illustrative, not AWS price quotes.
