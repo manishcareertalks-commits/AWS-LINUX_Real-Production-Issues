@@ -1,7 +1,14 @@
 # Kubernetes Graceful Shutdown
 
+Instagram link https://www.instagram.com/manishcareertalks/?hl=en
+
+Youtube link https://www.youtube.com/@ManishCareerTalks
+
 ## 1. Production scenario
 An application runs with three replicas. During a rolling deployment or scale-down, one Pod is terminated while users have active requests. Graceful shutdown allows in-flight requests to finish before the container exits.
+
+<img width="675" height="668" alt="image" src="https://github.com/user-attachments/assets/6b2b8222-2f6e-4567-a17d-55fde65ac9d7" />
+
 
 ## 2. Termination lifecycle
 1. Kubernetes marks the Pod for deletion and starts the termination grace period. EndpointSlice updates mark the terminating endpoint as not ready; traffic routing updates happen concurrently with container shutdown.
