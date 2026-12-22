@@ -1,5 +1,10 @@
 # Kubernetes `kubectl apply` Workflow --- Production & Interview Study Guide
 
+Instagram link https://www.instagram.com/manishcareertalks/?hl=en
+
+Youtube link https://www.youtube.com/@ManishCareerTalks
+
+
 <img width="965" height="837" alt="image" src="https://github.com/user-attachments/assets/1121c294-c421-4a66-b497-8c83dbc62fb9" />
 
 **Question:**
